@@ -1,5 +1,9 @@
 # Model Context Protocol Registry Changelog
 
+## [Add Carbium MCP Server] - {PR_MERGE_DATE}
+
+- Add Carbium to the official registry: Solana RPC and DAS reads, token data, prices and router quotes. Local stdio server run with `npx -y @carbium/mcp`; it starts with no key.
+
 ## [Add FinQuest US Stock and FinQuest Korea Stock MCP Servers] - 2026-12-23
 
 - Add FinQuest US Stock to the official registry: US stock and ETF financial statements, segment revenue, valuation, dividends, daily closing prices and ETF holdings. Hosted Streamable HTTP server at https://mcp.finquest.space/public/us/mcp with no sign-in or API key, a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients.
